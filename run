@@ -14,3 +14,4 @@ echo ""
 
 echo "RUST"
 if ! output=$(rustc funny.rs 2>&1); then echo "Error output: ${output%$'\n'*$'\n'*}"; fi
+rm funny
